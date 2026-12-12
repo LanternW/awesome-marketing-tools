@@ -27,6 +27,21 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Websites and Landing Pages](#websites-and-landing-pages)
 - [Disclosure](#disclosure)
 
+## [Affiliate and Partner Marketing](https://martechhunt.com/categories/influencer-affiliate)
+
+- [Crossbeam](https://www.crossbeam.com) - Partner ecosystem platform for finding account overlaps and co-selling with partners. Agent-ready (API, MCP).
+- [Dub](https://dub.co) - Link attribution platform for short links, conversion tracking, and affiliate programs. Agent-ready (API).
+- [FirstPromoter](https://firstpromoter.com) - Affiliate and referral program software for SaaS companies. Agent-ready (API).
+- [hiCreator](https://hicreator.ai) - Creator search, lookalikes, and outreach for Instagram, TikTok, YouTube, and X. Agent-ready (API, MCP).
+- [impact.com](https://impact.com) - Partnership management for affiliate, influencer, creator, and referral programs. Agent-ready (API).
+- [Introw](https://www.introw.com) - Partner relationship management with partner portals, deal registration, and CRM sync. Agent-ready (MCP).
+- [LinkJolt](https://www.linkjolt.io) - Affiliate program software for SaaS with link and coupon tracking and Stripe payouts. Agent-ready (API, MCP).
+- [Mention Me](https://www.mention-me.com) - Referral marketing platform that turns existing customers into a growth channel. Agent-ready (API).
+- [Modash](https://www.modash.io) - Influencer marketing platform to find, analyze, and monitor creators. Agent-ready (API).
+- [PartnerStack](https://partnerstack.com) - Partner ecosystem platform for SaaS affiliate, referral, and reseller programs. Agent-ready (API, MCP).
+- [Rewardful](https://www.rewardful.com) - Affiliate and customer referral tracking software for SaaS. Agent-ready (API).
+- [Tolt](https://tolt.com) - Affiliate program software for SaaS that works with Stripe, Paddle, and Chargebee. Agent-ready (API, MCP).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
