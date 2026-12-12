@@ -77,6 +77,16 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Segment](https://www.twilio.com/en-us/segment) - Customer data platform for collecting, unifying, and routing customer data. Agent-ready (API).
 - [Supermetrics](https://supermetrics.com) - Marketing data pipeline that pulls ad, analytics, and social data into reports. Agent-ready (API, MCP).
 
+## [Automation and Agents](https://martechhunt.com/categories/automation)
+
+- [Cogny](https://cogny.com) - AI marketing operations that drafts and ships changes across ads, search, and email. Agent-ready (MCP).
+- [Composio](https://composio.dev) - Tool connectors and managed authentication that let AI agents use thousands of apps. Agent-ready (API, MCP, CLI).
+- [Glasser](https://glasser.ai) - Pay-as-you-go access to people, company, search, and SEO data APIs. Agent-ready (API, MCP, CLI).
+- [Make](https://www.make.com) - Visual no-code platform for building automated and AI agent workflows. Agent-ready (API, MCP).
+- [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Open-source marketing skills library for AI coding agents (by Corey).
+- [n8n](https://n8n.io) - Workflow automation platform combining AI capabilities with code or no-code building. Agent-ready (API, CLI).
+- [Zapier](https://zapier.com) - Workflow automation and AI agents connecting thousands of apps. Agent-ready (API, MCP, CLI).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
