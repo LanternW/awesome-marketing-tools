@@ -152,6 +152,16 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Luma](https://luma.com) - Event pages, invitations, and ticketing for hosting events. Agent-ready (API).
 - [SavvyCal](https://savvycal.com) - Scheduling links that let invitees overlay their own calendar. Agent-ready (API, MCP).
 
+## [Forms and Surveys](https://martechhunt.com/categories/forms-surveys)
+
+- [Fillout](https://www.fillout.com) - Form, survey, and quiz builder that sends responses to your tools. Agent-ready (API).
+- [Jotform](https://www.jotform.com) - Online form builder with templates, payments, and integrations. Agent-ready (API).
+- [Poptin](https://www.poptin.com) - Popups, embedded forms, and email campaigns for websites and stores. Agent-ready (API, MCP).
+- [QuestionPunk](https://www.questionpunk.com) - Surveys and AI-moderated interviews with follow-up questions. Agent-ready (API, MCP).
+- [SurveyMonkey](https://www.surveymonkey.com) - Survey and form platform for feedback and market research. Agent-ready (API).
+- [Tally](https://tally.so) - Form builder with unlimited forms and submissions on its free plan. Agent-ready (API).
+- [Typeform](https://www.typeform.com) - Conversational forms and surveys with automated follow-up workflows. Agent-ready (API, MCP).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
