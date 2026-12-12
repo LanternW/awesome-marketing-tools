@@ -96,6 +96,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Attio](https://attio.com) - CRM built on flexible objects and lists for revenue teams. Agent-ready (API, MCP).
 - [AXL](https://axl.tech) - AI-native sales and marketing platform for leads, follow-up, booking, and payments. Agent-ready (API, MCP).
 - [Close](https://close.com) - Sales CRM with built-in calling, email, and an AI assistant. Agent-ready (API, MCP).
+- [Customer Rail](https://customerrail.com) - CRM for product-led SaaS that combines people, product usage, and revenue (by Corey). Agent-ready (API).
 - [folk](https://www.folk.app) - AI CRM for prospecting, engaging, and closing deals. Agent-ready (API).
 - [HubSpot](https://www.hubspot.com) - CRM platform with marketing, sales, and customer service software. Agent-ready (API, MCP, CLI).
 - [Pipedrive](https://www.pipedrive.com) - Sales CRM and pipeline management software. Agent-ready (API).
