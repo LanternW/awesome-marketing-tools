@@ -191,6 +191,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Adlicio](https://tryadlicio.com) - Collects customer comments and reviews from Reddit, Amazon, and more for research. Agent-ready (API, MCP, CLI).
 - [Adspy](https://www.adspy.sh) - Ad research on brands' Meta and Google ads through an MCP server. Agent-ready (API, MCP).
 - [Apify](https://apify.com) - Marketplace of ready-made web scrapers and automation tools. Agent-ready (API, MCP, CLI).
+- [Baxter](https://frombaxter.com) - Paste any URL for brand, SEO, competitor, and marketing strategy insights (by Corey).
 - [Browserbase](https://www.browserbase.com) - Headless browsers in the cloud for agents and web automation. Agent-ready (API, MCP).
 - [Calven](https://calven.ai) - Product marketing workspace for competitive intelligence, personas, positioning, and messaging. Agent-ready (MCP).
 - [DataXAPI](https://dataxapi.com) - Social media data API for TikTok, X, Douyin, Xiaohongshu, and more. Agent-ready (API, MCP, CLI).
