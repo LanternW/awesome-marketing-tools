@@ -87,6 +87,17 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [n8n](https://n8n.io) - Workflow automation platform combining AI capabilities with code or no-code building. Agent-ready (API, CLI).
 - [Zapier](https://zapier.com) - Workflow automation and AI agents connecting thousands of apps. Agent-ready (API, MCP, CLI).
 
+## [CRM](https://martechhunt.com/categories/crm)
+
+- [Attio](https://attio.com) - CRM built on flexible objects and lists for revenue teams. Agent-ready (API, MCP).
+- [AXL](https://axl.tech) - AI-native sales and marketing platform for leads, follow-up, booking, and payments. Agent-ready (API, MCP).
+- [Close](https://close.com) - Sales CRM with built-in calling, email, and an AI assistant. Agent-ready (API, MCP).
+- [folk](https://www.folk.app) - AI CRM for prospecting, engaging, and closing deals. Agent-ready (API).
+- [HubSpot](https://www.hubspot.com) - CRM platform with marketing, sales, and customer service software. Agent-ready (API, MCP, CLI).
+- [Pipedrive](https://www.pipedrive.com) - Sales CRM and pipeline management software. Agent-ready (API).
+- [Salesforce](https://www.salesforce.com) - CRM platform for sales, service, and marketing teams. Agent-ready (API, MCP, CLI).
+- [Zoho CRM](https://www.zoho.com/crm/) - Sales CRM for managing sales operations and deals. Agent-ready (API).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
