@@ -157,6 +157,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 
 ## [Forms and Surveys](https://martechhunt.com/categories/forms-surveys)
 
+- [Endpoint Forms](https://endpointforms.com) - Open-source, self-hostable form builder for marketers with integrations that fail loudly (by Corey).
 - [Fillout](https://www.fillout.com) - Form, survey, and quiz builder that sends responses to your tools. Agent-ready (API).
 - [Jotform](https://www.jotform.com) - Online form builder with templates, payments, and integrations. Agent-ready (API).
 - [Poptin](https://www.poptin.com) - Popups, embedded forms, and email campaigns for websites and stores. Agent-ready (API, MCP).
