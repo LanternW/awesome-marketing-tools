@@ -82,6 +82,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Cogny](https://cogny.com) - AI marketing operations that drafts and ships changes across ads, search, and email. Agent-ready (MCP).
 - [Composio](https://composio.dev) - Tool connectors and managed authentication that let AI agents use thousands of apps. Agent-ready (API, MCP, CLI).
 - [Glasser](https://glasser.ai) - Pay-as-you-go access to people, company, search, and SEO data APIs. Agent-ready (API, MCP, CLI).
+- [Magister](https://magistermarketing.com) - Gives AI agents your marketing context, analytics, ad data, and approved tool access (by Corey). Agent-ready (MCP).
 - [Make](https://www.make.com) - Visual no-code platform for building automated and AI agent workflows. Agent-ready (API, MCP).
 - [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Open-source marketing skills library for AI coding agents (by Corey).
 - [n8n](https://n8n.io) - Workflow automation platform combining AI capabilities with code or no-code building. Agent-ready (API, CLI).
