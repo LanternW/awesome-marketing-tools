@@ -142,6 +142,16 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Sequenzy](https://www.sequenzy.com) - Email marketing for SaaS with campaigns, automated sequences, and transactional email. Agent-ready (API, MCP, CLI).
 - [Truelist](https://truelist.io) - Email list verification in bulk or by API to reduce bounces (by Corey). Agent-ready (API, MCP, CLI).
 
+## [Events, Webinars, and Scheduling](https://martechhunt.com/categories/events-webinars)
+
+- [Attendir](https://attendir.com) - B2B event promotion through branded LinkedIn share cards for attendees. Agent-ready (API, MCP).
+- [Cal.com](https://cal.com) - Open-source scheduling software for online bookings. Agent-ready (API).
+- [Calendly](https://calendly.com) - Meeting scheduling with routing, reminders, and follow-up. Agent-ready (API, MCP).
+- [Demio](https://www.demio.com) - Browser-based webinar software for marketers. Agent-ready (API).
+- [Livestorm](https://livestorm.co) - Webinar and virtual event platform for marketing teams. Agent-ready (API, MCP).
+- [Luma](https://luma.com) - Event pages, invitations, and ticketing for hosting events. Agent-ready (API).
+- [SavvyCal](https://savvycal.com) - Scheduling links that let invitees overlay their own calendar. Agent-ready (API, MCP).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
