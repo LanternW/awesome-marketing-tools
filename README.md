@@ -181,6 +181,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [RB2B](https://www.rb2b.com) - Identifies people visiting your website and sends them to Slack or CRM.
 - [rowbound](https://github.com/eliasstravik/rowbound) - Open-source CLI and MCP server for data enrichment in Google Sheets. Agent-ready (MCP, CLI).
 - [Salesloft](https://www.salesloft.com) - Sales engagement platform that turns buyer signals into actions. Agent-ready (API).
+- [SitesUsing](https://sitesusing.com) - Find websites by the technologies they use and export the list as CSV (by Corey). Agent-ready (API, MCP).
 - [Snov.io](https://snov.io) - Lead finding, email and phone enrichment, and cold outreach automation. Agent-ready (API).
 - [TheirStack](https://theirstack.com) - Job postings and technographics data for finding companies by hiring and tech stack. Agent-ready (API, MCP).
 - [ZoomInfo](https://www.zoominfo.com) - B2B contact and company data platform for go-to-market teams. Agent-ready (API, MCP).
