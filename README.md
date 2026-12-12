@@ -246,6 +246,16 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [SEOmator](https://seomator.com) - SEO and GEO agent with keyword tracking and an open-source audit engine. Agent-ready (MCP, CLI).
 - [WeCookFlow](https://wecookflow.com) - Compares guest post prices for the same sites across link marketplaces. Agent-ready (MCP).
 
+## [SMS and Push](https://martechhunt.com/categories/sms-push)
+
+- [Attentive](https://www.attentive.com) - SMS and email marketing platform for consumer brands. Agent-ready (API, MCP).
+- [AudienceTap](https://www.audiencetap.com) - Text-to-buy SMS platform for direct-to-consumer ecommerce brands.
+- [Braze](https://www.braze.com) - Customer engagement platform for cross-channel messaging. Agent-ready (API).
+- [OneSignal](https://onesignal.com) - Mobile push, web push, SMS, email, and in-app messaging. Agent-ready (API).
+- [Plivo](https://www.plivo.com) - Cloud communications APIs for SMS, voice, WhatsApp, and AI voice agents. Agent-ready (API).
+- [Postscript](https://postscript.io) - SMS and email retention marketing for Shopify brands. Agent-ready (API).
+- [Twilio](https://www.twilio.com) - Communication APIs for SMS, voice, email, and WhatsApp. Agent-ready (API, MCP, CLI).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
