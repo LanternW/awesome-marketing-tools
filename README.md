@@ -51,6 +51,16 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Profound](https://www.tryprofound.com) - Shows what customers ask AI and measures brand presence in AI answers. Agent-ready (API).
 - [Scrunch](https://scrunch.com) - Monitors brand presence in AI search and optimizes site content for AI agents.
 
+## [AI Writing and Content](https://martechhunt.com/categories/ai-writing)
+
+- [Agent Press Wire](https://agentpresswire.dev) - Press release drafting and newswire distribution API built for AI agents. Agent-ready (API, MCP).
+- [AirOps](https://www.airops.com) - Content workflows for AI search visibility and SEO content production. Agent-ready (API).
+- [Copy.ai](https://www.copy.ai) - AI platform for automating go-to-market content and workflows.
+- [Grammarly](https://www.grammarly.com) - AI writing assistant for grammar, tone, and text generation across apps.
+- [Jasper](https://www.jasper.ai) - AI agents and workflows for marketing content creation. Agent-ready (API).
+- [Marcora](https://marcora.ai) - Shared source of positioning, brand voice, and product facts for AI tools. Agent-ready (API, MCP).
+- [Writer](https://writer.com) - Enterprise AI platform for content generation and business workflows. Agent-ready (API).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
