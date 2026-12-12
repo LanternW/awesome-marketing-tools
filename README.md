@@ -42,6 +42,15 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Rewardful](https://www.rewardful.com) - Affiliate and customer referral tracking software for SaaS. Agent-ready (API).
 - [Tolt](https://tolt.com) - Affiliate program software for SaaS that works with Stripe, Paddle, and Chargebee. Agent-ready (API, MCP).
 
+## AI Search Visibility
+
+- [cloro](https://cloro.com) - API that returns parsed answers and citations from ChatGPT, Gemini, and Google AI Mode. Agent-ready (API, MCP).
+- [Omnia](https://www.useomnia.com) - AI visibility tracking for ChatGPT, Perplexity, Claude, and Google AI Overviews. Agent-ready (API, MCP).
+- [Otterly.AI](https://otterly.ai) - Monitors how AI search engines mention and cite your brand and website. Agent-ready (API).
+- [Peec AI](https://peec.ai) - AI search platform showing how brands are discovered and represented in AI answers.
+- [Profound](https://www.tryprofound.com) - Shows what customers ask AI and measures brand presence in AI answers. Agent-ready (API).
+- [Scrunch](https://scrunch.com) - Monitors brand presence in AI search and optimizes site content for AI agents.
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
