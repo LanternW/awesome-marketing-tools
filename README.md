@@ -269,6 +269,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 ## [Social Media](https://martechhunt.com/categories/social-media)
 
 - [Buffer](https://buffer.com) - Social media scheduling, publishing, and analytics. Agent-ready (API, MCP).
+- [goodfolk](https://github.com/coreyhaines31/goodfolk) - Employee-generated content platform that helps teams post on LinkedIn and X (by Corey).
 - [Hootsuite](https://www.hootsuite.com) - Social media management with scheduling, analytics, and social listening. Agent-ready (API).
 - [Later](https://later.com) - Social media management and influencer marketing platform.
 - [Post Bridge](https://www.post-bridge.com) - Post content to many social platforms at once. Agent-ready (API, MCP, CLI).
