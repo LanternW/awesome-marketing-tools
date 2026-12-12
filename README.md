@@ -162,6 +162,25 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Tally](https://tally.so) - Form builder with unlimited forms and submissions on its free plan. Agent-ready (API).
 - [Typeform](https://www.typeform.com) - Conversational forms and surveys with automated follow-up workflows. Agent-ready (API, MCP).
 
+## [Lead Generation and Outreach](https://martechhunt.com/categories/lead-gen-abm)
+
+- [Apollo.io](https://www.apollo.io) - B2B contact data, prospecting, and outreach in one sales platform. Agent-ready (API, MCP).
+- [Clay](https://www.clay.com) - GTM data enrichment and agentic workflows across many data providers. Agent-ready (API, MCP, CLI).
+- [FullEnrich](https://fullenrich.com) - Waterfall enrichment that finds emails and phone numbers across many providers. Agent-ready (API, MCP).
+- [Gong](https://www.gong.io) - Revenue intelligence that records and analyzes sales conversations. Agent-ready (API).
+- [HeyReach](https://www.heyreach.io) - LinkedIn outreach automation across multiple sender accounts. Agent-ready (API, MCP, CLI).
+- [Hunter](https://hunter.io) - Finds and verifies professional email addresses and sends cold emails. Agent-ready (API, MCP).
+- [Instantly](https://instantly.ai) - Cold email outreach with a B2B lead database and deliverability tools. Agent-ready (API, MCP).
+- [LeadMagic](https://leadmagic.io) - B2B prospecting and enrichment for work emails and mobile numbers. Agent-ready (API, MCP, CLI).
+- [lemlist](https://www.lemlist.com) - Multichannel outbound across email, LinkedIn, and calls with verified contacts. Agent-ready (API, MCP, CLI).
+- [Outreach](https://www.outreach.ai) - Sales engagement and revenue platform for sequences, forecasting, and deal management. Agent-ready (API, MCP).
+- [RB2B](https://www.rb2b.com) - Identifies people visiting your website and sends them to Slack or CRM.
+- [rowbound](https://github.com/eliasstravik/rowbound) - Open-source CLI and MCP server for data enrichment in Google Sheets. Agent-ready (MCP, CLI).
+- [Salesloft](https://www.salesloft.com) - Sales engagement platform that turns buyer signals into actions. Agent-ready (API).
+- [Snov.io](https://snov.io) - Lead finding, email and phone enrichment, and cold outreach automation. Agent-ready (API).
+- [TheirStack](https://theirstack.com) - Job postings and technographics data for finding companies by hiring and tech stack. Agent-ready (API, MCP).
+- [ZoomInfo](https://www.zoominfo.com) - B2B contact and company data platform for go-to-market teams. Agent-ready (API, MCP).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
