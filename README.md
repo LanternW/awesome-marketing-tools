@@ -217,6 +217,15 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Reddit Ads](https://www.business.reddit.com) - Advertising to Reddit communities by interest and conversation. Agent-ready (API).
 - [TikTok Ads](https://ads.tiktok.com/business/) - Advertising platform for TikTok's short-form video audience. Agent-ready (API).
 
+## [Reviews and Reputation](https://martechhunt.com/categories/reviews-reputation)
+
+- [Capterra](https://www.capterra.com) - Software discovery and comparison site backed by verified user reviews.
+- [G2](https://www.g2.com) - Software marketplace with user reviews, comparisons, and buyer intent data. Agent-ready (API).
+- [Product Hunt](https://www.producthunt.com) - Community for launching and discovering new products. Agent-ready (API, MCP).
+- [Senja](https://senja.io) - Collect, manage, and share customer testimonials on your website.
+- [Testimonial](https://testimonial.to) - Capture and showcase testimonials, case studies, and NPS feedback.
+- [Trustpilot](https://www.trustpilot.com) - Open review platform where customers review businesses. Agent-ready (API).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
