@@ -209,6 +209,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [SocialToAI](https://socialtoai.com) - Social media data for AI agents from Reddit, TikTok, RedNote, and more. Agent-ready (API, MCP).
 - [SparkToro](https://sparktoro.com) - Audience research showing what websites, podcasts, and accounts your audience follows.
 - [SpecStream](https://specstream.ai) - Live web data for search, extraction, enrichment, and monitoring. Agent-ready (API, MCP, CLI).
+- [SwipeWell](https://www.swipewell.app) - Chrome extension for saving and organizing marketing examples in a swipe file (by Corey).
 - [Tapline](https://tapline.sh) - Maintained APIs for social, property, travel, and market data. Agent-ready (API, MCP).
 
 ## [Paid Ads](https://martechhunt.com/categories/paid-ads)
