@@ -77,6 +77,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [PostHog](https://posthog.com) - Open-source product analytics with session replay, feature flags, and experiments. Agent-ready (API, MCP, CLI).
 - [Segment](https://www.twilio.com/en-us/segment) - Customer data platform for collecting, unifying, and routing customer data. Agent-ready (API).
 - [Supermetrics](https://supermetrics.com) - Marketing data pipeline that pulls ad, analytics, and social data into reports. Agent-ready (API, MCP).
+- [TracerKit](https://tracerkit.com) - Tag management that verifies tracking pixels fire and alerts when one goes silent (by Corey). Agent-ready (API, CLI).
 
 ## [Automation and Agents](https://martechhunt.com/categories/automation)
 
