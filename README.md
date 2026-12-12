@@ -61,6 +61,22 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Marcora](https://marcora.ai) - Shared source of positioning, brand voice, and product facts for AI tools. Agent-ready (API, MCP).
 - [Writer](https://writer.com) - Enterprise AI platform for content generation and business workflows. Agent-ready (API).
 
+## [Analytics](https://martechhunt.com/categories/analytics)
+
+- [Adobe Analytics](https://business.adobe.com/products/analytics/adobe-analytics.html) - Enterprise analytics across web, mobile, and product interactions. Agent-ready (API).
+- [Amplitude](https://amplitude.com) - Product analytics, experimentation, and feedback for digital products. Agent-ready (API, MCP).
+- [Converly](https://converly.io) - Sends server-side conversions with lead details to ad platforms and analytics tools. Agent-ready (API, MCP, CLI).
+- [Coupler.io](https://www.coupler.io) - No-code data integration that blends marketing data from many apps into reports. Agent-ready (API, MCP).
+- [Fathom Analytics](https://usefathom.com) - Cookieless, privacy-first website analytics. Agent-ready (API).
+- [Google Analytics](https://marketingplatform.google.com/about/analytics/) - Google's website and app analytics for measuring traffic and conversions. Agent-ready (API, MCP).
+- [Matomo](https://matomo.org) - Open-source, privacy-focused web analytics with full data ownership. Agent-ready (API).
+- [Mixpanel](https://mixpanel.com) - Product analytics with session replay, experiments, and feature flags. Agent-ready (API, MCP).
+- [Pendo](https://www.pendo.io) - Product analytics and in-app guidance for tracking feature adoption. Agent-ready (API).
+- [Plausible](https://plausible.io) - Lightweight, open-source, privacy-friendly web analytics. Agent-ready (API).
+- [PostHog](https://posthog.com) - Open-source product analytics with session replay, feature flags, and experiments. Agent-ready (API, MCP, CLI).
+- [Segment](https://www.twilio.com/en-us/segment) - Customer data platform for collecting, unifying, and routing customer data. Agent-ready (API).
+- [Supermetrics](https://supermetrics.com) - Marketing data pipeline that pulls ad, analytics, and social data into reports. Agent-ready (API, MCP).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
