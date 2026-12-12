@@ -77,14 +77,14 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [PostHog](https://posthog.com) - Open-source product analytics with session replay, feature flags, and experiments. Agent-ready (API, MCP, CLI).
 - [Segment](https://www.twilio.com/en-us/segment) - Customer data platform for collecting, unifying, and routing customer data. Agent-ready (API).
 - [Supermetrics](https://supermetrics.com) - Marketing data pipeline that pulls ad, analytics, and social data into reports. Agent-ready (API, MCP).
-- [TracerKit](https://tracerkit.com) - Tag management that verifies tracking pixels fire and alerts when one goes silent (by Corey). Agent-ready (API, CLI).
+- [TracerKit](https://tracerkit.com) - Tag management that verifies tracking pixels fire and alerts when they stop (by Corey). Agent-ready (API, CLI).
 
 ## [Automation and Agents](https://martechhunt.com/categories/automation)
 
 - [Cogny](https://cogny.com) - AI marketing operations that drafts and ships changes across ads, search, and email. Agent-ready (MCP).
 - [Composio](https://composio.dev) - Tool connectors and managed authentication that let AI agents use thousands of apps. Agent-ready (API, MCP, CLI).
 - [Glasser](https://glasser.ai) - Pay-as-you-go access to people, company, search, and SEO data APIs. Agent-ready (API, MCP, CLI).
-- [Magister](https://magistermarketing.com) - Gives AI agents your marketing context, analytics, ad data, and approved tool access (by Corey). Agent-ready (MCP).
+- [Magister](https://magistermarketing.com) - Gives AI agents your marketing context, ad data, and approved tool access (by Corey). Agent-ready (MCP).
 - [Make](https://www.make.com) - Visual no-code platform for building automated and AI agent workflows. Agent-ready (API, MCP).
 - [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Open-source marketing skills library for AI coding agents (by Corey).
 - [n8n](https://n8n.io) - Workflow automation platform combining AI capabilities with code or no-code building. Agent-ready (API, CLI).
@@ -181,7 +181,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [RB2B](https://www.rb2b.com) - Identifies people visiting your website and sends them to Slack or CRM.
 - [rowbound](https://github.com/eliasstravik/rowbound) - Open-source CLI and MCP server for data enrichment in Google Sheets. Agent-ready (MCP, CLI).
 - [Salesloft](https://www.salesloft.com) - Sales engagement platform that turns buyer signals into actions. Agent-ready (API).
-- [SitesUsing](https://sitesusing.com) - Find websites by the technologies they use and export the list as CSV (by Corey). Agent-ready (API, MCP).
+- [SitesUsing](https://sitesusing.com) - Find websites by the technologies they use and export lists as CSV (by Corey). Agent-ready (API, MCP).
 - [Snov.io](https://snov.io) - Lead finding, email and phone enrichment, and cold outreach automation. Agent-ready (API).
 - [TheirStack](https://theirstack.com) - Job postings and technographics data for finding companies by hiring and tech stack. Agent-ready (API, MCP).
 - [ZoomInfo](https://www.zoominfo.com) - B2B contact and company data platform for go-to-market teams. Agent-ready (API, MCP).
