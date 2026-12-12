@@ -268,6 +268,18 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Tublish](https://tublish.com) - Post to many social platforms at once, plus a link-in-bio page. Agent-ready (API, MCP).
 - [Typefully](https://typefully.com) - Write, schedule, and publish posts to X, LinkedIn, Threads, and Bluesky. Agent-ready (API, MCP).
 
+## [Websites and Landing Pages](https://martechhunt.com/categories/websites-cms)
+
+- [Contentful](https://www.contentful.com) - Headless content platform for managing content across channels. Agent-ready (API, CLI).
+- [Framer](https://www.framer.com) - Website builder with a CMS, hosting, analytics, and an AI design agent. Agent-ready (API).
+- [Ploy](https://ploy.ai) - AI marketing platform for building pages, SEO, and website conversion. Agent-ready (MCP, CLI).
+- [Sanity](https://www.sanity.io) - Content platform with a structured, schema-as-code headless CMS. Agent-ready (API, CLI).
+- [Shopify](https://www.shopify.com) - Commerce platform for building and running online stores. Agent-ready (API, CLI).
+- [Strapi](https://strapi.io) - Open-source TypeScript headless CMS. Agent-ready (API, CLI).
+- [Unbounce](https://unbounce.com) - Landing page builder with A/B testing and AI traffic routing. Agent-ready (API, MCP).
+- [Webflow](https://webflow.com) - Visual website builder with CMS and hosting. Agent-ready (API, MCP, CLI).
+- [WordPress](https://wordpress.org) - Open-source software for building websites and blogs. Agent-ready (API, CLI).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
