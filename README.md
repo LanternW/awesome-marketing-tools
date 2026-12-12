@@ -122,6 +122,26 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [WaveSpeedAI](https://wavespeed.ai) - One API for many image, video, and audio generation models. Agent-ready (API, MCP, CLI).
 - [Wistia](https://wistia.com) - Video hosting, webinars, and engagement analytics for business. Agent-ready (API).
 
+## [Email Marketing](https://martechhunt.com/categories/email-marketing)
+
+- [ActiveCampaign](https://www.activecampaign.com) - Marketing automation for email, SMS, and WhatsApp with a built-in CRM. Agent-ready (API, MCP).
+- [beehiiv](https://www.beehiiv.com) - Newsletter platform for growing, publishing, and monetizing an audience. Agent-ready (API, MCP).
+- [Brevo](https://www.brevo.com) - Email and SMS marketing, automation, CRM, and transactional email. Agent-ready (API, MCP).
+- [Customer.io](https://customer.io) - Customer engagement platform for email, push, SMS, and in-app messaging. Agent-ready (API, MCP).
+- [Hyper Elements](https://www.hyperelements.dev) - Renders and checks emails across mail clients for AI agents. Agent-ready (CLI).
+- [Kit](https://kit.com) - Email marketing and newsletter platform for creators. Agent-ready (API, MCP).
+- [Klaviyo](https://www.klaviyo.com) - Email and SMS marketing with a B2C CRM for ecommerce brands. Agent-ready (API, MCP).
+- [Loops](https://loops.so) - Email platform for SaaS covering marketing, product, and transactional email. Agent-ready (API, MCP).
+- [Mailchimp](https://mailchimp.com) - Email and SMS marketing platform with automation and audience management. Agent-ready (API).
+- [MailerLite](https://www.mailerlite.com) - Email marketing for newsletters, automation, landing pages, and forms. Agent-ready (API).
+- [Nitrosend](https://nitrosend.com) - Email campaigns, automated flows, and transactional email run from an AI agent. Agent-ready (API, MCP, CLI).
+- [Postmark](https://postmarkapp.com) - Email delivery service for transactional and marketing email. Agent-ready (API).
+- [Precleared](https://precleared.dev) - Checks whether a cold marketing email to an address is allowed by country. Agent-ready (API, MCP, CLI).
+- [Resend](https://resend.com) - Email API for developers sending transactional and marketing email. Agent-ready (API, MCP, CLI).
+- [SendGrid](https://www.twilio.com/en-us/sendgrid) - Email API and marketing campaigns from Twilio. Agent-ready (API).
+- [Sequenzy](https://www.sequenzy.com) - Email marketing for SaaS with campaigns, automated sequences, and transactional email. Agent-ready (API, MCP, CLI).
+- [Truelist](https://truelist.io) - Email list verification in bulk or by API to reduce bounces (by Corey). Agent-ready (API, MCP, CLI).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
