@@ -205,6 +205,18 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [SpecStream](https://specstream.ai) - Live web data for search, extraction, enrichment, and monitoring. Agent-ready (API, MCP, CLI).
 - [Tapline](https://tapline.sh) - Maintained APIs for social, property, travel, and market data. Agent-ready (API, MCP).
 
+## [Paid Ads](https://martechhunt.com/categories/paid-ads)
+
+- [Adeli](https://www.tryadeli.com) - Unified API for publishing and running ads on Instagram, TikTok, and more. Agent-ready (API, MCP).
+- [AdKit](https://adkit.so) - Research competitors, create ads, and manage campaigns across ad platforms. Agent-ready (MCP, CLI).
+- [Google Ads](https://business.google.com/us/google-ads/) - Advertising on Google Search, YouTube, and Google's partner network. Agent-ready (API, MCP).
+- [Hermoso](https://hermoso.ai) - AI marketing agent for UGC and video ads, posting, and ad campaigns. Agent-ready (API, MCP, CLI).
+- [LinkedIn Ads](https://business.linkedin.com/advertise/ads) - Self-serve ads targeting LinkedIn members by job title, company, and industry. Agent-ready (API).
+- [Meta Ads](https://www.facebook.com/business/ads) - Ads across Facebook, Instagram, Messenger, and WhatsApp. Agent-ready (API, MCP).
+- [Microsoft Advertising](https://about.ads.microsoft.com) - Search and audience advertising across Bing and Microsoft properties. Agent-ready (API).
+- [Reddit Ads](https://www.business.reddit.com) - Advertising to Reddit communities by interest and conversation. Agent-ready (API).
+- [TikTok Ads](https://ads.tiktok.com/business/) - Advertising platform for TikTok's short-form video audience. Agent-ready (API).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
