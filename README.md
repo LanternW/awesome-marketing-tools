@@ -69,6 +69,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Coupler.io](https://www.coupler.io) - No-code data integration that blends marketing data from many apps into reports. Agent-ready (API, MCP).
 - [Fathom Analytics](https://usefathom.com) - Cookieless, privacy-first website analytics. Agent-ready (API).
 - [Google Analytics](https://marketingplatform.google.com/about/analytics/) - Google's website and app analytics for measuring traffic and conversions. Agent-ready (API, MCP).
+- [Headstream](https://headstream.app) - Web analytics and revenue attribution for SaaS, tying visits to Stripe payments (by Corey). Agent-ready (API, MCP, CLI).
 - [Matomo](https://matomo.org) - Open-source, privacy-focused web analytics with full data ownership. Agent-ready (API).
 - [Mixpanel](https://mixpanel.com) - Product analytics with session replay, experiments, and feature flags. Agent-ready (API, MCP).
 - [Pendo](https://www.pendo.io) - Product analytics and in-app guidance for tracking feature adoption. Agent-ready (API).
