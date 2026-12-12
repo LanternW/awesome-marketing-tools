@@ -120,6 +120,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [HeyGen](https://www.heygen.com) - AI avatar video generation from text scripts. Agent-ready (API, MCP).
 - [Hyperframes](https://github.com/heygen-com/hyperframes) - Open-source video framework from HeyGen that renders HTML to MP4. Agent-ready (CLI).
 - [Loom](https://www.loom.com) - Screen and camera recording with video sharing.
+- [Relayer](https://relayer.app) - Client review for agencies: collect feedback on creative and submit one round (by Corey). Agent-ready (MCP).
 - [Synthesia](https://www.synthesia.io) - AI video platform with avatars for business video in many languages. Agent-ready (API).
 - [Wavegrain](https://wavegrain.com) - Creates and schedules branded TikTok slideshows and Instagram carousels. Agent-ready (API, MCP).
 - [WaveSpeedAI](https://wavespeed.ai) - One API for many image, video, and audio generation models. Agent-ready (API, MCP, CLI).
