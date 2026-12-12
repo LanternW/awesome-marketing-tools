@@ -98,6 +98,15 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Salesforce](https://www.salesforce.com) - CRM platform for sales, service, and marketing teams. Agent-ready (API, MCP, CLI).
 - [Zoho CRM](https://www.zoho.com/crm/) - Sales CRM for managing sales operations and deals. Agent-ready (API).
 
+## [CRO and Testing](https://martechhunt.com/categories/cro-testing)
+
+- [ABWatcher](https://www.abwatcher.com) - Library of competitors' public A/B tests, plus testing on your own site. Agent-ready (API, MCP).
+- [GrowthBook](https://www.growthbook.io) - Open-source, warehouse-native experimentation, feature flags, and product analytics. Agent-ready (API, MCP).
+- [Hotjar](https://contentsquare.com/hotjar/) - Heatmaps, session recordings, and surveys for understanding on-site behavior. Agent-ready (API).
+- [Microsoft Clarity](https://clarity.microsoft.com) - Free heatmaps and session recordings for websites. Agent-ready (API, MCP).
+- [Optimizely](https://www.optimizely.com) - Experimentation, A/B testing, and digital experience platform. Agent-ready (API, MCP).
+- [Wingify](https://wingify.com) - Experimentation, personalization, and behavior analytics platform from the merged VWO and AB Tasty.
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
