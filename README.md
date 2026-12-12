@@ -181,6 +181,30 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [TheirStack](https://theirstack.com) - Job postings and technographics data for finding companies by hiring and tech stack. Agent-ready (API, MCP).
 - [ZoomInfo](https://www.zoominfo.com) - B2B contact and company data platform for go-to-market teams. Agent-ready (API, MCP).
 
+## Market Research
+
+- [Adlicio](https://tryadlicio.com) - Collects customer comments and reviews from Reddit, Amazon, and more for research. Agent-ready (API, MCP, CLI).
+- [Adspy](https://www.adspy.sh) - Ad research on brands' Meta and Google ads through an MCP server. Agent-ready (API, MCP).
+- [Apify](https://apify.com) - Marketplace of ready-made web scrapers and automation tools. Agent-ready (API, MCP, CLI).
+- [Browserbase](https://www.browserbase.com) - Headless browsers in the cloud for agents and web automation. Agent-ready (API, MCP).
+- [Calven](https://calven.ai) - Product marketing workspace for competitive intelligence, personas, positioning, and messaging. Agent-ready (MCP).
+- [DataXAPI](https://dataxapi.com) - Social media data API for TikTok, X, Douyin, Xiaohongshu, and more. Agent-ready (API, MCP, CLI).
+- [Exa](https://exa.ai) - Web search API for AI agents with content retrieval. Agent-ready (API, MCP).
+- [Firecrawl](https://www.firecrawl.dev) - Turns websites into clean, LLM-ready data for AI agents. Agent-ready (API, MCP).
+- [Firehose](https://firehose.com) - Real-time web monitoring for brand mentions, news, and competitor updates. Agent-ready (API).
+- [GetYouTubeTranscript](https://getyoutubetranscript.com) - YouTube transcripts, video search, and channel data. Agent-ready (API, MCP, CLI).
+- [Google Trends](https://trends.google.com/trends/) - Explore search interest in terms and topics by time and location.
+- [MentionDrop](https://www.mentiondrop.com) - Brand mention monitoring on Reddit, Google News, and search, delivered to agents. Agent-ready (API, MCP).
+- [Parallel](https://parallel.ai) - Web search and research APIs for AI agents. Agent-ready (API, MCP).
+- [ScrapeCreators](https://scrapecreators.com) - Social media scraping API for TikTok, Instagram, YouTube, X, and more. Agent-ready (API, MCP, CLI).
+- [ScrapeWhale](https://scrapewhale.dev) - Web data API for brand research: traffic estimates, ads, and social profiles. Agent-ready (API, MCP).
+- [SignalShelf](https://signalshelf.dev) - API for public reviews, app listings, and news about products and competitors. Agent-ready (API, MCP).
+- [Similarweb](https://www.similarweb.com) - Digital market intelligence with website traffic and competitor data. Agent-ready (API, MCP).
+- [SocialToAI](https://socialtoai.com) - Social media data for AI agents from Reddit, TikTok, RedNote, and more. Agent-ready (API, MCP).
+- [SparkToro](https://sparktoro.com) - Audience research showing what websites, podcasts, and accounts your audience follows.
+- [SpecStream](https://specstream.ai) - Live web data for search, extraction, enrichment, and monitoring. Agent-ready (API, MCP, CLI).
+- [Tapline](https://tapline.sh) - Maintained APIs for social, property, travel, and market data. Agent-ready (API, MCP).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
