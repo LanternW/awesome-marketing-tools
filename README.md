@@ -134,6 +134,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [beehiiv](https://www.beehiiv.com) - Newsletter platform for growing, publishing, and monetizing an audience. Agent-ready (API, MCP).
 - [Brevo](https://www.brevo.com) - Email and SMS marketing, automation, CRM, and transactional email. Agent-ready (API, MCP).
 - [Customer.io](https://customer.io) - Customer engagement platform for email, push, SMS, and in-app messaging. Agent-ready (API, MCP).
+- [Hearth](https://hearthmessaging.com) - Customer engagement across email and in-app messages, built around the person (by Corey).
 - [Hyper Elements](https://www.hyperelements.dev) - Renders and checks emails across mail clients for AI agents. Agent-ready (CLI).
 - [Kit](https://kit.com) - Email marketing and newsletter platform for creators. Agent-ready (API, MCP).
 - [Klaviyo](https://www.klaviyo.com) - Email and SMS marketing with a B2C CRM for ecommerce brands. Agent-ready (API, MCP).
