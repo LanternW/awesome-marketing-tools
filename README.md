@@ -107,6 +107,21 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Optimizely](https://www.optimizely.com) - Experimentation, A/B testing, and digital experience platform. Agent-ready (API, MCP).
 - [Wingify](https://wingify.com) - Experimentation, personalization, and behavior analytics platform from the merged VWO and AB Tasty.
 
+## [Design and Video](https://martechhunt.com/categories/design)
+
+- [AdMakeAI](https://admakeai.com) - Generates image and video ads for Meta, TikTok, and Shopify from product photos. Agent-ready (API, MCP).
+- [Canva](https://www.canva.com) - Online design tool for social posts, presentations, videos, and more. Agent-ready (API).
+- [CardCrafter](https://www.cardcrafter.cn) - AI image cards for Chinese social platforms like Xiaohongshu and Weibo. Agent-ready (API, MCP).
+- [Descript](https://www.descript.com) - Video and audio editor where you edit media by editing the transcript.
+- [Figma](https://www.figma.com) - Collaborative design canvas for interfaces, prototypes, and marketing assets. Agent-ready (API, MCP).
+- [HeyGen](https://www.heygen.com) - AI avatar video generation from text scripts. Agent-ready (API, MCP).
+- [Hyperframes](https://github.com/heygen-com/hyperframes) - Open-source video framework from HeyGen that renders HTML to MP4. Agent-ready (CLI).
+- [Loom](https://www.loom.com) - Screen and camera recording with video sharing.
+- [Synthesia](https://www.synthesia.io) - AI video platform with avatars for business video in many languages. Agent-ready (API).
+- [Wavegrain](https://wavegrain.com) - Creates and schedules branded TikTok slideshows and Instagram carousels. Agent-ready (API, MCP).
+- [WaveSpeedAI](https://wavespeed.ai) - One API for many image, video, and audio generation models. Agent-ready (API, MCP, CLI).
+- [Wistia](https://wistia.com) - Video hosting, webinars, and engagement analytics for business. Agent-ready (API).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
