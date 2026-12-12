@@ -226,6 +226,26 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Testimonial](https://testimonial.to) - Capture and showcase testimonials, case studies, and NPS feedback.
 - [Trustpilot](https://www.trustpilot.com) - Open review platform where customers review businesses. Agent-ready (API).
 
+## [SEO](https://martechhunt.com/categories/seo)
+
+- [Ahrefs](https://ahrefs.com) - SEO toolset for backlinks, keyword research, and site audits. Agent-ready (API, MCP).
+- [AISA](https://aisa.one) - Company, people, keyword, and AI answer data for AI agents, priced per result. Agent-ready (API, MCP, CLI).
+- [ASOScan](https://asoscan.com) - App Store Optimization for iOS and Android: keywords, rank tracking, and competitors. Agent-ready (API, MCP).
+- [DataForSEO](https://dataforseo.com) - SEO data APIs for SERPs, keywords, backlinks, and on-page analysis. Agent-ready (API).
+- [GoAnyAPI](https://goanyapi.com) - One API key for SEO, Google Ads, social, and AI search data. Agent-ready (API, MCP, CLI).
+- [Google Search Console](https://search.google.com/search-console/about) - Free Google tool for measuring search traffic and fixing indexing issues. Agent-ready (API).
+- [Keywords Everywhere](https://keywordseverywhere.com) - Browser extension showing search volume, CPC, and competition data. Agent-ready (API).
+- [Manifold](https://www.manifoldmcp.com) - Hosted MCP server with SEO, AI answer, social, ad, and lead data. Agent-ready (API, MCP).
+- [Moz](https://moz.com) - SEO software for keyword research, link analysis, and local SEO. Agent-ready (API).
+- [RankParse](https://rankparse.com) - Backlink, Search Console, and ranking data for AI agents doing SEO. Agent-ready (API, MCP).
+- [SaaSCity](https://saascity.io) - SaaS and AI tool directory and launch platform with a directory dataset. Agent-ready (API, MCP, CLI).
+- [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/) - Desktop website crawler for technical SEO audits. Agent-ready (MCP, CLI).
+- [SearchApi](https://www.searchapi.io) - Real-time Google and other search engine results as structured JSON. Agent-ready (API, MCP).
+- [Semrush](https://www.semrush.com) - Platform for SEO, PPC, content, and AI search visibility research. Agent-ready (API, MCP).
+- [The SEO Agent](https://www.theseoagent.ai) - AI SEO agent for keyword research, sourced posts, and CMS publishing. Agent-ready (API, MCP).
+- [SEOmator](https://seomator.com) - SEO and GEO agent with keyword tracking and an open-source audit engine. Agent-ready (MCP, CLI).
+- [WeCookFlow](https://wecookflow.com) - Compares guest post prices for the same sites across link marketplaces. Agent-ready (MCP).
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
